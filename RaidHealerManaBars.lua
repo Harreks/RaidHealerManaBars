@@ -159,7 +159,7 @@ local function SetupManaBars()
                     AssignBarToUnit(unit)
                 end
             end
-        elseif not RaidHealerManaBarsDB[activeProfile].onlyInsideRaid then
+        elseif activeProfile and RaidHealerManaBarsDB[activeProfile] and not RaidHealerManaBarsDB[activeProfile].onlyInsideRaid then
             for i = 1, 4 do
                 local unit = 'party' .. i
                 local unitRole = UnitGroupRolesAssigned(unit)
