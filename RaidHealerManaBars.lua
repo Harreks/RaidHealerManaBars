@@ -125,8 +125,10 @@ local function AssignBarToUnit(unit)
     selectedBar.bar:SetMinMaxValues(0, unitMaxMana)
     if barDefaults.classColor then
         local unitClass = UnitClassBase(unit)
-        local classColor = DarkenClassColor(C_ClassColor.GetClassColor(unitClass))
-        selectedBar.bar:SetStatusBarColor(classColor.r, classColor.g, classColor.b, 1)
+        if unitClass then
+            local classColor = DarkenClassColor(C_ClassColor.GetClassColor(unitClass))
+            selectedBar.bar:SetStatusBarColor(classColor.r, classColor.g, classColor.b, 1)
+        end
     end
     selectedBar.name:SetText(unitName)
     barsContainer.unitBarMap[unit] = selectedBarIndex
