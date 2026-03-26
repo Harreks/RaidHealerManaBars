@@ -51,7 +51,7 @@ end
 
 local function UpdateBar(unit)
     local unitCurrentMana = UnitPower(unit, Enum.PowerType.Mana)
-    local unitPercentMana = format("%.4s", UnitPowerPercent(unit, Enum.PowerType.Mana, false, CurveConstants.ScaleTo100))
+    local unitPercentMana = format("%.0f", UnitPowerPercent(unit, Enum.PowerType.Mana, false, CurveConstants.ScaleTo100))
     local unitBarIndex = barsContainer.unitBarMap[unit]
     local barWrapper = barsContainer.barList[unitBarIndex]
     barWrapper.bar:SetValue(unitCurrentMana)

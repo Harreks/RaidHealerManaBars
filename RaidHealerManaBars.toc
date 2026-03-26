@@ -1,7 +1,7 @@
 ## Interface: 120000
 ## Title: Raid Healer Mana Bars
 ## Author: Harrek
-## Version: 1.0.2
+## Version: 1.0.3
 ## Notes: Shows mana of all healers in your raid
 ## IconTexture: 135768
 ## Category: Dungeons & Raids
